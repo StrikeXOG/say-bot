@@ -1,5 +1,6 @@
 import discord
 from discord.ext import commands
+import os
 
 intents = discord.Intents.default()
 intents.message_content = True
@@ -15,5 +16,5 @@ async def on_ready():
 async def say(ctx, *, message):
     await ctx.send(message)
     await ctx.message.delete()
-import os
-bot.run(os.getenv("TOKEN"))
+
+bot.run(os.environ["TOKEN"])

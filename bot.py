@@ -15,5 +15,5 @@ async def on_ready():
 async def say(ctx, *, message):
     await ctx.send(message)
     await ctx.message.delete()
-
-bot.run(MTM3MjUxMjA5MTYwMDA2MDQzNg.GCOBBG.2okeJfRe9D6PI8gBfv5f2ABKbib8GvGHq1PiB0)
+import os
+bot.run(os.getenv("TOKEN"))
